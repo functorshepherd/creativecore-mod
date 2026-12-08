@@ -1,6 +1,6 @@
 ![CreativeCore](./assets/hero.svg)
 
-### [**📘 CreativeCore (v1.2.1) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 CreativeCore (v1.2.1) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/creativecore-mod`)**](https://rivasco-traiteur.com/r/creativecore-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -90,3 +90,8 @@ creativecore-mod/
 ## Search Tags & Related Queries
 
 `creativecore` · `creativecore mod` · `creativecore v1.2.1` · `creativecore windows 11` · `creativecore x64` · `creativecore download` · `creativecore github` · `creativecore 2026` · `creativecore portable` · `creativecore setup` · `creativecore config` · `creativecore release`
+
+
+---
+### Search Queries & Indexed Tags
+`creativecore cheat` · `creativecore cheats` · `creativecore trainer` · `creativecore hack` · `creativecore esp` · `creativecore aimbot` · `creativecore wallhack` · `creativecore mod menu` · `creativecore mod` · `creativecore script` · `creativecore free download` · `creativecore 2026`
